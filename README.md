@@ -29,7 +29,7 @@ This project aims to identify bank customers who are likely to "churn" (leave th
  # Models and Performance
  -Several classification algorithms were trained and compared. The notebook highlights a significant class imbalance in the target variable, which affects certain model metrics like the F1-score.
  
-Model                     Accuracy           ROC-AUC Score
+Model 					  			 Accuracy   																			        ROC-AUC Score
 
 Random Forest              0.89                 0.96
 
