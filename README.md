@@ -28,13 +28,21 @@ This project aims to identify bank customers who are likely to "churn" (leave th
  4-Data Split: The processed data was split into training and testing sets (typically 70/30).
  # Models and Performance
  -Several classification algorithms were trained and compared. The notebook highlights a significant class imbalance in the target variable, which affects certain model metrics like the F1-score.
-Model,Accuracy,ROC-AUC Score
-Random Forest,0.89,0.96
-K-Nearest Neighbors (KNN),0.85,0.92
-Decision Tree,0.75,0.83
-Gaussian Naive Bayes,0.75,0.82
-Logistic Regression,0.74,0.81
-Support Vector Machine (SVM),0.74,0.81
+ 
+Model                     Accuracy           ROC-AUC Score
+
+Random Forest              0.89                 0.96
+
+K-Nearest Neighbors        0.85                 0.92
+
+Decision Tree              0.75                 0.83
+
+Gaussian Naive Bayes       0.75                 0.82
+
+Logistic Regression        0.74                 0.81
+
+Support Vector Machine     0.74                 0.81
+
  
  # Conclusion
  The Random Forest Classifier is the best-performing model in this pipeline, achieving the highest accuracy and the best ability to distinguish between churners and non-churners (indicated by the 0.96 ROC-AUC). While KNN performs well after tuning, simpler linear models like Logistic Regression struggle to capture the non-linear complexities in this specific dataset.
